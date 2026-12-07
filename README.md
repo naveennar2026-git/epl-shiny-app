@@ -10,7 +10,7 @@ Over the last 10 seasons (2016/17 to 2025/26), many different teams have played 
 
 Teams are classified by the number of seasons they played in the EPL during that window:
 
-**[🔗 Launch the app]((https://naveen-nar10.shinyapps.io/PremierLeagueStatistics/))**
+**[🔗 Launch the app](https://naveen-nar10.shinyapps.io/PremierLeagueStatistics/)**
 
 | Classification | Seasons in the EPL |
 |---|---|
